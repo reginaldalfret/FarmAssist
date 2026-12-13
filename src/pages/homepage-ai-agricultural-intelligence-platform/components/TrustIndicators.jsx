@@ -1,3 +1,6 @@
+/**
+ * @fileoverview Module documentation for TrustIndicators.jsx in pages/homepage-ai-agricultural-intelligence-platform/components.
+ */
 import React from 'react';
 import Icon from '../../../components/AppIcon';
 import Image from '../../../components/AppImage';
