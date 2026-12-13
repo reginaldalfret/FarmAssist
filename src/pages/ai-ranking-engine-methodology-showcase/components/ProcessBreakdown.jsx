@@ -1,3 +1,6 @@
+/**
+ * @fileoverview Module documentation for ProcessBreakdown.jsx in pages/ai-ranking-engine-methodology-showcase/components.
+ */
 import React, { useState } from 'react';
 import Icon from '../../../components/AppIcon';
 
