@@ -1,3 +1,6 @@
+/**
+ * @fileoverview Module documentation for index.jsx in pages/ai-ranking-engine-methodology-showcase.
+ */
 import React from 'react';
 import Header from '../../components/ui/Header';
 import HeroVisualization from './components/HeroVisualization';
