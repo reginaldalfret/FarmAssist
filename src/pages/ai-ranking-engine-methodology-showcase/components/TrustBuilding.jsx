@@ -1,3 +1,6 @@
+/**
+ * @fileoverview Module documentation for TrustBuilding.jsx in pages/ai-ranking-engine-methodology-showcase/components.
+ */
 import React from 'react';
 import Icon from '../../../components/AppIcon';
 
