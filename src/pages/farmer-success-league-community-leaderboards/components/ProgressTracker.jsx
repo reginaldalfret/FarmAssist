@@ -1,3 +1,6 @@
+/**
+ * @fileoverview Module documentation for ProgressTracker.jsx in pages/farmer-success-league-community-leaderboards/components.
+ */
 import React, { useState } from 'react';
 import Icon from '../../../components/AppIcon';
 import { LineChart, Line, XAxis, YAxis, CartesianGrid, Tooltip, ResponsiveContainer } from 'recharts';
