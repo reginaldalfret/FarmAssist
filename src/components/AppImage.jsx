@@ -1,3 +1,6 @@
+/**
+ * @fileoverview Module documentation for AppImage.jsx in components.
+ */
 import React from 'react';
 
 function Image({
