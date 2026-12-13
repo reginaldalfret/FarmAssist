@@ -1,3 +1,6 @@
+/**
+ * @fileoverview Module documentation for ComparisonTool.jsx in pages/farmer-success-league-community-leaderboards/components.
+ */
 import React, { useState } from 'react';
 import Icon from '../../../components/AppIcon';
 import Select from '../../../components/ui/Select';
