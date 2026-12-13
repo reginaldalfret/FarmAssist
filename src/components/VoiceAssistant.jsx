@@ -1,3 +1,6 @@
+/**
+ * @fileoverview Module documentation for VoiceAssistant.jsx in components.
+ */
 import React, { useState, useEffect, useRef, useCallback } from 'react';
 import { Mic, MicOff, Volume2, VolumeX, X, ChevronUp, BookOpen, Navigation } from 'lucide-react';
 import { useNavigate, useLocation } from 'react-router-dom';
