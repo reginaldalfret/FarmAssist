@@ -1,3 +1,6 @@
+/**
+ * @fileoverview Module documentation for ErrorBoundary.jsx in components.
+ */
 import React from "react";
 import Icon from "./AppIcon";
 
