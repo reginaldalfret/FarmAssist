@@ -1,3 +1,6 @@
+/**
+ * @fileoverview Module documentation for ChallengeCard.jsx in pages/farmer-success-league-community-leaderboards/components.
+ */
 import React, { useState } from 'react';
 import Icon from '../../../components/AppIcon';
 import Button from '../../../components/ui/Button';
