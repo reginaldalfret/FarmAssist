@@ -1,3 +1,6 @@
+/**
+ * @fileoverview Module documentation for App.jsx in root.
+ */
 import React from "react";
 import Routes from "./Routes";
 import VoiceAssistant from "./components/VoiceAssistant";
