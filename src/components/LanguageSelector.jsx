@@ -1,3 +1,6 @@
+/**
+ * @fileoverview Module documentation for LanguageSelector.jsx in components.
+ */
 import React, { useState, useRef, useEffect } from 'react';
 import { Globe, ChevronDown, Check } from 'lucide-react';
 import { LANGUAGES, useLanguage } from '../context/LanguageContext';
