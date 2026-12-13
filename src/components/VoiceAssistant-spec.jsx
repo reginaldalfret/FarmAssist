@@ -1,3 +1,6 @@
+/**
+ * @fileoverview Module documentation for VoiceAssistant-spec.jsx in components.
+ */
 # 🏆 AgroYield AI — HACKATHON WINNER V0.dev PROMPT
 ## Complete: Voice I/O + Navigation | Database | ML Models | All Broken Features Fixed | 15+ New Features
 
