@@ -1,3 +1,6 @@
+/**
+ * @fileoverview Module documentation for index.jsx in pages/crop-championship-center-interactive-rankings.
+ */
 import React, { useState, useEffect } from 'react';
 import Header from '../../components/ui/Header';
 import Icon from '../../components/AppIcon';
