@@ -1,3 +1,6 @@
+/**
+ * @fileoverview Module documentation for Checkbox.jsx in components/ui.
+ */
 import React from "react";
 import { Check, Minus } from "lucide-react";
 import { cn } from "../../utils/cn";
