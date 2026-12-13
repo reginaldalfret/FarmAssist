@@ -1,3 +1,6 @@
+/**
+ * @fileoverview Module documentation for CropGrowthSimulation.jsx in pages/ai-ranking-engine-methodology-showcase/components.
+ */
 import React, { useState, useEffect, useRef } from 'react';
 import Icon from '../../../components/AppIcon';
 import Button from '../../../components/ui/Button';
