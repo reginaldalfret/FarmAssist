@@ -1,3 +1,6 @@
+/**
+ * @fileoverview Module documentation for index.jsx in pages/farmer-success-league-community-leaderboards.
+ */
 import React, { useState } from 'react';
 import Icon from '../../components/AppIcon';
 import Button from '../../components/ui/Button';
