@@ -1,3 +1,6 @@
+/**
+ * @fileoverview Module documentation for LanguageContext.jsx in context.
+ */
 import React, { createContext, useContext, useState } from 'react';
 
 export const LANGUAGES = [
