@@ -1,3 +1,6 @@
+/**
+ * @fileoverview Module documentation for translations.js in i18n.
+ */
 export const translations = {
   'en-IN': {
     'nav_home': 'Home',
