@@ -1,3 +1,6 @@
+/**
+ * @fileoverview Module documentation for Routes.jsx in root.
+ */
 import React from "react";
 import { BrowserRouter, Routes as RouterRoutes, Route } from "react-router-dom";
 import ScrollToTop from "components/ScrollToTop";
