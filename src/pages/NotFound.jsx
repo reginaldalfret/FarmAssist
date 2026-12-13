@@ -1,3 +1,6 @@
+/**
+ * @fileoverview Module documentation for NotFound.jsx in pages.
+ */
 import React from 'react';
 import { useNavigate } from 'react-router-dom';
 import Button from 'components/ui/Button';
