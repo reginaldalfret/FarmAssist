@@ -1,3 +1,6 @@
+/**
+ * @fileoverview Module documentation for CropComparisonModal.jsx in pages/crop-championship-center-interactive-rankings/components.
+ */
 import React from 'react';
 import Icon from '../../../components/AppIcon';
 import Button from '../../../components/ui/Button';
