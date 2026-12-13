@@ -1,3 +1,6 @@
+/**
+ * @fileoverview Module documentation for CropRankingTable.jsx in pages/crop-championship-center-interactive-rankings/components.
+ */
 import React, { useState } from 'react';
 import Icon from '../../../components/AppIcon';
 
