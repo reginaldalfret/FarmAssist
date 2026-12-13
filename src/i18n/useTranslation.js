@@ -1,3 +1,6 @@
+/**
+ * @fileoverview Module documentation for useTranslation.js in i18n.
+ */
 import { useLanguage } from '../context/LanguageContext';
 import { translations } from './translations';
 
