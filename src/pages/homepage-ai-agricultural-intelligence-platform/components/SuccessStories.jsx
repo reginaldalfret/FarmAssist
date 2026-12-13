@@ -1,3 +1,6 @@
+/**
+ * @fileoverview Module documentation for SuccessStories.jsx in pages/homepage-ai-agricultural-intelligence-platform/components.
+ */
 import React, { useState } from 'react';
 import { Link } from 'react-router-dom';
 import Icon from '../../../components/AppIcon';
