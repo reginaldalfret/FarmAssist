@@ -1,3 +1,6 @@
+/**
+ * @fileoverview Module documentation for HeroSection.jsx in pages/homepage-ai-agricultural-intelligence-platform/components.
+ */
 import React, { useState, useEffect } from 'react';
 import { Link } from 'react-router-dom';
 import Icon from '../../../components/AppIcon';
