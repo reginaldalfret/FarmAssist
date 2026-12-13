@@ -1,3 +1,6 @@
+/**
+ * @fileoverview Module documentation for HeroVisualization.jsx in pages/ai-ranking-engine-methodology-showcase/components.
+ */
 import React, { useState, useEffect } from 'react';
 import Icon from '../../../components/AppIcon';
 
