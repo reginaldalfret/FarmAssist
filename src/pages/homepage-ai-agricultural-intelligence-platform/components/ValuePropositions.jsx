@@ -1,3 +1,6 @@
+/**
+ * @fileoverview Module documentation for ValuePropositions.jsx in pages/homepage-ai-agricultural-intelligence-platform/components.
+ */
 import React from 'react';
 import { Link } from 'react-router-dom';
 import Icon from '../../../components/AppIcon';
