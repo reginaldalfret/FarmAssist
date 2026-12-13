@@ -1,3 +1,6 @@
+/**
+ * @fileoverview Module documentation for Input.jsx in components/ui.
+ */
 import React from "react";
 import { cn } from "../../utils/cn";
 
