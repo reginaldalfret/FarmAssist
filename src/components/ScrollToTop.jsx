@@ -1,3 +1,6 @@
+/**
+ * @fileoverview Module documentation for ScrollToTop.jsx in components.
+ */
 import { useEffect } from "react";
 import { useLocation } from "react-router-dom";
 
