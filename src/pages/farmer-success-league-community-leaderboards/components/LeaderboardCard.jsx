@@ -1,3 +1,6 @@
+/**
+ * @fileoverview Module documentation for LeaderboardCard.jsx in pages/farmer-success-league-community-leaderboards/components.
+ */
 import React from 'react';
 import Icon from '../../../components/AppIcon';
 import Image from '../../../components/AppImage';
