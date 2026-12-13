@@ -1,3 +1,6 @@
+/**
+ * @fileoverview Module documentation for AchievementBadge.jsx in pages/farmer-success-league-community-leaderboards/components.
+ */
 import React from 'react';
 import Icon from '../../../components/AppIcon';
 
