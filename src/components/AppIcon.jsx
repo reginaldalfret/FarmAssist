@@ -1,3 +1,6 @@
+/**
+ * @fileoverview Module documentation for AppIcon.jsx in components.
+ */
 import React from 'react';
 import * as LucideIcons from 'lucide-react';
 import { HelpCircle } from 'lucide-react';
