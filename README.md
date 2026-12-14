@@ -144,3 +144,4 @@ npm run build
 | [`GovernmentSchemeIntegration`](src/pages/regional-intelligence-center-location-specific-insights/components/GovernmentSchemeIntegration.jsx) | Presents government scheme information for regional farming. |
 | [`LocalExpertNetwork`](src/pages/regional-intelligence-center-location-specific-insights/components/LocalExpertNetwork.jsx) | Lists local agricultural experts and their contact options. |
 | [`RegionalMap`](src/pages/regional-intelligence-center-location-specific-insights/components/RegionalMap.jsx) | Lets visitors select a region through the regional map. |
+| [`RegionalSuccessStories`](src/pages/regional-intelligence-center-location-specific-insights/components/RegionalSuccessStories.jsx) | Highlights farmer stories associated with local regions. |
