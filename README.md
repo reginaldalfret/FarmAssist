@@ -136,3 +136,4 @@ npm run build
 | [`Footer`](src/pages/homepage-ai-agricultural-intelligence-platform/components/Footer.jsx) | Provides footer links and supporting page information. |
 | [`HeroSection`](src/pages/homepage-ai-agricultural-intelligence-platform/components/HeroSection.jsx) | Introduces the platform and its primary assessment actions. |
 | [`SuccessStories`](src/pages/homepage-ai-agricultural-intelligence-platform/components/SuccessStories.jsx) | Highlights farmer stories on the home page. |
+| [`TrendingRankings`](src/pages/homepage-ai-agricultural-intelligence-platform/components/TrendingRankings.jsx) | Surfaces trending crop rankings on the home page. |
