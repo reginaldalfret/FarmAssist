@@ -153,3 +153,4 @@ npm run build
 | [`ROICalculator`](src/pages/treatment-rankings-fertilizer-pesticide-intelligence/components/ROICalculator.jsx) | Estimates return on investment for treatment decisions. |
 | [`TreatmentCategoryTabs`](src/pages/treatment-rankings-fertilizer-pesticide-intelligence/components/TreatmentCategoryTabs.jsx) | Switches between treatment ranking categories. |
 | [`TreatmentRankingCard`](src/pages/treatment-rankings-fertilizer-pesticide-intelligence/components/TreatmentRankingCard.jsx) | Displays ranked treatment details and comparison actions. |
+| [`Treatment rankings page`](src/pages/treatment-rankings-fertilizer-pesticide-intelligence/index.jsx) | Composes treatment rankings, recommendations, price tracking, and ROI tools. |
