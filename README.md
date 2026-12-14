@@ -146,3 +146,4 @@ npm run build
 | [`RegionalMap`](src/pages/regional-intelligence-center-location-specific-insights/components/RegionalMap.jsx) | Lets visitors select a region through the regional map. |
 | [`RegionalSuccessStories`](src/pages/regional-intelligence-center-location-specific-insights/components/RegionalSuccessStories.jsx) | Highlights farmer stories associated with local regions. |
 | [`SoilSpecificGuidance`](src/pages/regional-intelligence-center-location-specific-insights/components/SoilSpecificGuidance.jsx) | Presents farming guidance organized by soil conditions. |
+| [`Regional intelligence page`](src/pages/regional-intelligence-center-location-specific-insights/index.jsx) | Composes location-specific rankings, guidance, and support information. |
