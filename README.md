@@ -113,3 +113,4 @@ npm run build
 | [`AccuracyComparison`](src/pages/ai-ranking-engine-methodology-showcase/components/AccuracyComparison.jsx) | Presents the methodology page accuracy comparison panel. |
 | [`AlgorithmInAction`](src/pages/ai-ranking-engine-methodology-showcase/components/AlgorithmInAction.jsx) | Shows how example inputs are used in the ranking walkthrough. |
 | [`CropGrowthSimulation`](src/pages/ai-ranking-engine-methodology-showcase/components/CropGrowthSimulation.jsx) | Visualizes crop growth over time under selected treatment scenarios. |
+| [`HeroVisualization`](src/pages/ai-ranking-engine-methodology-showcase/components/HeroVisualization.jsx) | Provides the introductory visual for the methodology page. |
