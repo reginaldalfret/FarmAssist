@@ -109,3 +109,4 @@ npm run build
 | [`Header`](src/components/ui/Header.jsx) | Provides global navigation and entry points for language selection and sign-in. |
 | [`LanguageContext`](src/context/LanguageContext.jsx) | Shares the selected interface locale and translation access across React components. |
 | [`NotFound`](src/pages/NotFound.jsx) | Displays the fallback screen for paths that do not match an application route. |
+| [`AI ranking methodology page`](src/pages/ai-ranking-engine-methodology-showcase/index.jsx) | Composes the educational page about the ranking methodology. |
