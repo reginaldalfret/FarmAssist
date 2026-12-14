@@ -111,3 +111,4 @@ npm run build
 | [`NotFound`](src/pages/NotFound.jsx) | Displays the fallback screen for paths that do not match an application route. |
 | [`AI ranking methodology page`](src/pages/ai-ranking-engine-methodology-showcase/index.jsx) | Composes the educational page about the ranking methodology. |
 | [`AccuracyComparison`](src/pages/ai-ranking-engine-methodology-showcase/components/AccuracyComparison.jsx) | Presents the methodology page accuracy comparison panel. |
+| [`AlgorithmInAction`](src/pages/ai-ranking-engine-methodology-showcase/components/AlgorithmInAction.jsx) | Shows how example inputs are used in the ranking walkthrough. |
