@@ -152,3 +152,4 @@ npm run build
 | [`PriceTracker`](src/pages/treatment-rankings-fertilizer-pesticide-intelligence/components/PriceTracker.jsx) | Displays treatment price information for comparison. |
 | [`ROICalculator`](src/pages/treatment-rankings-fertilizer-pesticide-intelligence/components/ROICalculator.jsx) | Estimates return on investment for treatment decisions. |
 | [`TreatmentCategoryTabs`](src/pages/treatment-rankings-fertilizer-pesticide-intelligence/components/TreatmentCategoryTabs.jsx) | Switches between treatment ranking categories. |
+| [`TreatmentRankingCard`](src/pages/treatment-rankings-fertilizer-pesticide-intelligence/components/TreatmentRankingCard.jsx) | Displays ranked treatment details and comparison actions. |
