@@ -121,3 +121,4 @@ npm run build
 | [`CropComparisonModal`](src/pages/crop-championship-center-interactive-rankings/components/CropComparisonModal.jsx) | Supports side-by-side inspection of selected crops. |
 | [`CropRankingTable`](src/pages/crop-championship-center-interactive-rankings/components/CropRankingTable.jsx) | Renders crop ranking rows using the current filter context. |
 | [`FilterPanel`](src/pages/crop-championship-center-interactive-rankings/components/FilterPanel.jsx) | Collects ranking filters such as region, season, and farm size. |
+| [`MobileCropCards`](src/pages/crop-championship-center-interactive-rankings/components/MobileCropCards.jsx) | Displays crop ranking results in a compact card layout. |
