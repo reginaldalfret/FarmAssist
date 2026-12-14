@@ -120,3 +120,4 @@ npm run build
 | [`TrustBuilding`](src/pages/ai-ranking-engine-methodology-showcase/components/TrustBuilding.jsx) | Provides trust-oriented context and supporting information for the ranking approach. |
 | [`CropComparisonModal`](src/pages/crop-championship-center-interactive-rankings/components/CropComparisonModal.jsx) | Supports side-by-side inspection of selected crops. |
 | [`CropRankingTable`](src/pages/crop-championship-center-interactive-rankings/components/CropRankingTable.jsx) | Renders crop ranking rows using the current filter context. |
+| [`FilterPanel`](src/pages/crop-championship-center-interactive-rankings/components/FilterPanel.jsx) | Collects ranking filters such as region, season, and farm size. |
