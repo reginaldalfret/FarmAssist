@@ -106,3 +106,4 @@ npm run build
 
 -------------------------------------------------------------------
 | [`VoiceAssistant`](src/components/VoiceAssistant.jsx) | Provides speech controls for supported voice navigation and spoken page content. |
+| [`Header`](src/components/ui/Header.jsx) | Provides global navigation and entry points for language selection and sign-in. |
