@@ -117,3 +117,4 @@ npm run build
 | [`InteractiveSliders`](src/pages/ai-ranking-engine-methodology-showcase/components/InteractiveSliders.jsx) | Lets visitors adjust demo parameters used in the methodology explanation. |
 | [`ProcessBreakdown`](src/pages/ai-ranking-engine-methodology-showcase/components/ProcessBreakdown.jsx) | Explains the stages presented in the ranking process. |
 | [`ScientificValidation`](src/pages/ai-ranking-engine-methodology-showcase/components/ScientificValidation.jsx) | Presents validation information on the methodology page. |
+| [`TrustBuilding`](src/pages/ai-ranking-engine-methodology-showcase/components/TrustBuilding.jsx) | Provides trust-oriented context and supporting information for the ranking approach. |
