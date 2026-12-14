@@ -151,3 +151,4 @@ npm run build
 | [`ExpertRecommendations`](src/pages/treatment-rankings-fertilizer-pesticide-intelligence/components/ExpertRecommendations.jsx) | Presents expert recommendations for treatment choices. |
 | [`PriceTracker`](src/pages/treatment-rankings-fertilizer-pesticide-intelligence/components/PriceTracker.jsx) | Displays treatment price information for comparison. |
 | [`ROICalculator`](src/pages/treatment-rankings-fertilizer-pesticide-intelligence/components/ROICalculator.jsx) | Estimates return on investment for treatment decisions. |
+| [`TreatmentCategoryTabs`](src/pages/treatment-rankings-fertilizer-pesticide-intelligence/components/TreatmentCategoryTabs.jsx) | Switches between treatment ranking categories. |
