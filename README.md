@@ -130,3 +130,4 @@ npm run build
 | [`ChallengeCard`](src/pages/farmer-success-league-community-leaderboards/components/ChallengeCard.jsx) | Presents a farmer challenge and its join interaction. |
 | [`ComparisonTool`](src/pages/farmer-success-league-community-leaderboards/components/ComparisonTool.jsx) | Compares farm metrics with average and top-performer values. |
 | [`LeaderboardCard`](src/pages/farmer-success-league-community-leaderboards/components/LeaderboardCard.jsx) | Displays a farmer ranking and related profile details. |
+| [`ProgressTracker`](src/pages/farmer-success-league-community-leaderboards/components/ProgressTracker.jsx) | Shows progress toward farming goals and achievements. |
