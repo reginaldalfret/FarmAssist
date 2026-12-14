@@ -141,3 +141,4 @@ npm run build
 | [`ValuePropositions`](src/pages/homepage-ai-agricultural-intelligence-platform/components/ValuePropositions.jsx) | Summarizes the platform benefits presented on the home page. |
 | [`Homepage`](src/pages/homepage-ai-agricultural-intelligence-platform/index.jsx) | Composes the home page content sections. |
 | [`ClimateAdaptedRankings`](src/pages/regional-intelligence-center-location-specific-insights/components/ClimateAdaptedRankings.jsx) | Shows crop rankings adapted to local climate conditions. |
+| [`GovernmentSchemeIntegration`](src/pages/regional-intelligence-center-location-specific-insights/components/GovernmentSchemeIntegration.jsx) | Presents government scheme information for regional farming. |
