@@ -139,3 +139,4 @@ npm run build
 | [`TrendingRankings`](src/pages/homepage-ai-agricultural-intelligence-platform/components/TrendingRankings.jsx) | Surfaces trending crop rankings on the home page. |
 | [`TrustIndicators`](src/pages/homepage-ai-agricultural-intelligence-platform/components/TrustIndicators.jsx) | Displays the trust indicators featured on the home page. |
 | [`ValuePropositions`](src/pages/homepage-ai-agricultural-intelligence-platform/components/ValuePropositions.jsx) | Summarizes the platform benefits presented on the home page. |
+| [`Homepage`](src/pages/homepage-ai-agricultural-intelligence-platform/index.jsx) | Composes the home page content sections. |
