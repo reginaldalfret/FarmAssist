@@ -137,3 +137,4 @@ npm run build
 | [`HeroSection`](src/pages/homepage-ai-agricultural-intelligence-platform/components/HeroSection.jsx) | Introduces the platform and its primary assessment actions. |
 | [`SuccessStories`](src/pages/homepage-ai-agricultural-intelligence-platform/components/SuccessStories.jsx) | Highlights farmer stories on the home page. |
 | [`TrendingRankings`](src/pages/homepage-ai-agricultural-intelligence-platform/components/TrendingRankings.jsx) | Surfaces trending crop rankings on the home page. |
+| [`TrustIndicators`](src/pages/homepage-ai-agricultural-intelligence-platform/components/TrustIndicators.jsx) | Displays the trust indicators featured on the home page. |
