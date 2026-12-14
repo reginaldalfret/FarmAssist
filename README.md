@@ -105,3 +105,4 @@ npm run build
 
 
 -------------------------------------------------------------------
+| [`VoiceAssistant`](src/components/VoiceAssistant.jsx) | Provides speech controls for supported voice navigation and spoken page content. |
