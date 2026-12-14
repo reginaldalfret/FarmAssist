@@ -149,3 +149,4 @@ npm run build
 | [`Regional intelligence page`](src/pages/regional-intelligence-center-location-specific-insights/index.jsx) | Composes location-specific rankings, guidance, and support information. |
 | [`TreatmentComparisonModal`](src/pages/treatment-rankings-fertilizer-pesticide-intelligence/components/ComparisonModal.jsx) | Compares selected fertilizer and pesticide treatments. |
 | [`ExpertRecommendations`](src/pages/treatment-rankings-fertilizer-pesticide-intelligence/components/ExpertRecommendations.jsx) | Presents expert recommendations for treatment choices. |
+| [`PriceTracker`](src/pages/treatment-rankings-fertilizer-pesticide-intelligence/components/PriceTracker.jsx) | Displays treatment price information for comparison. |
