@@ -114,3 +114,4 @@ npm run build
 | [`AlgorithmInAction`](src/pages/ai-ranking-engine-methodology-showcase/components/AlgorithmInAction.jsx) | Shows how example inputs are used in the ranking walkthrough. |
 | [`CropGrowthSimulation`](src/pages/ai-ranking-engine-methodology-showcase/components/CropGrowthSimulation.jsx) | Visualizes crop growth over time under selected treatment scenarios. |
 | [`HeroVisualization`](src/pages/ai-ranking-engine-methodology-showcase/components/HeroVisualization.jsx) | Provides the introductory visual for the methodology page. |
+| [`InteractiveSliders`](src/pages/ai-ranking-engine-methodology-showcase/components/InteractiveSliders.jsx) | Lets visitors adjust demo parameters used in the methodology explanation. |
