@@ -147,3 +147,4 @@ npm run build
 | [`RegionalSuccessStories`](src/pages/regional-intelligence-center-location-specific-insights/components/RegionalSuccessStories.jsx) | Highlights farmer stories associated with local regions. |
 | [`SoilSpecificGuidance`](src/pages/regional-intelligence-center-location-specific-insights/components/SoilSpecificGuidance.jsx) | Presents farming guidance organized by soil conditions. |
 | [`Regional intelligence page`](src/pages/regional-intelligence-center-location-specific-insights/index.jsx) | Composes location-specific rankings, guidance, and support information. |
+| [`TreatmentComparisonModal`](src/pages/treatment-rankings-fertilizer-pesticide-intelligence/components/ComparisonModal.jsx) | Compares selected fertilizer and pesticide treatments. |
