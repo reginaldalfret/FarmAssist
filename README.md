@@ -127,3 +127,4 @@ npm run build
 | [`SuccessProbabilityCalculator`](src/pages/crop-championship-center-interactive-rankings/components/SuccessProbabilityCalculator.jsx) | Estimates crop success probability from the selected inputs. |
 | [`Crop championship page`](src/pages/crop-championship-center-interactive-rankings/index.jsx) | Composes the interactive crop rankings, filters, and comparison tools. |
 | [`AchievementBadge`](src/pages/farmer-success-league-community-leaderboards/components/AchievementBadge.jsx) | Displays an achievement badge with optional supporting details. |
+| [`ChallengeCard`](src/pages/farmer-success-league-community-leaderboards/components/ChallengeCard.jsx) | Presents a farmer challenge and its join interaction. |
