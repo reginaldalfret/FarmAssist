@@ -131,3 +131,4 @@ npm run build
 | [`ComparisonTool`](src/pages/farmer-success-league-community-leaderboards/components/ComparisonTool.jsx) | Compares farm metrics with average and top-performer values. |
 | [`LeaderboardCard`](src/pages/farmer-success-league-community-leaderboards/components/LeaderboardCard.jsx) | Displays a farmer ranking and related profile details. |
 | [`ProgressTracker`](src/pages/farmer-success-league-community-leaderboards/components/ProgressTracker.jsx) | Shows progress toward farming goals and achievements. |
+| [`SuccessStoryCard`](src/pages/farmer-success-league-community-leaderboards/components/SuccessStoryCard.jsx) | Presents an individual farmer success story. |
