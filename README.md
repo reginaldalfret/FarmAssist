@@ -133,3 +133,4 @@ npm run build
 | [`ProgressTracker`](src/pages/farmer-success-league-community-leaderboards/components/ProgressTracker.jsx) | Shows progress toward farming goals and achievements. |
 | [`SuccessStoryCard`](src/pages/farmer-success-league-community-leaderboards/components/SuccessStoryCard.jsx) | Presents an individual farmer success story. |
 | [`Farmer success league page`](src/pages/farmer-success-league-community-leaderboards/index.jsx) | Composes leaderboards, challenges, progress, and farmer stories. |
+| [`Footer`](src/pages/homepage-ai-agricultural-intelligence-platform/components/Footer.jsx) | Provides footer links and supporting page information. |
