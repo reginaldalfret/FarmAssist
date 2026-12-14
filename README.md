@@ -122,3 +122,4 @@ npm run build
 | [`CropRankingTable`](src/pages/crop-championship-center-interactive-rankings/components/CropRankingTable.jsx) | Renders crop ranking rows using the current filter context. |
 | [`FilterPanel`](src/pages/crop-championship-center-interactive-rankings/components/FilterPanel.jsx) | Collects ranking filters such as region, season, and farm size. |
 | [`MobileCropCards`](src/pages/crop-championship-center-interactive-rankings/components/MobileCropCards.jsx) | Displays crop ranking results in a compact card layout. |
+| [`RegionalLeaderboard`](src/pages/crop-championship-center-interactive-rankings/components/RegionalLeaderboard.jsx) | Shows crop performance data grouped by region. |
